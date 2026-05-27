@@ -20,7 +20,7 @@ library(tidyverse)
 
 
 ```{r}
-mpg
+mpg 
 ```
 ```{r} 
 ggplot(data=mpg)+
