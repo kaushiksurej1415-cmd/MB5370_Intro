@@ -6,6 +6,10 @@ output: html_document
 ---
 
 
+install.packages("tidyverse")
+install.packages("knitr")
+
+
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
