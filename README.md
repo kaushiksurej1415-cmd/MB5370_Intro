@@ -17,5 +17,5 @@ Step 3: With the completion of the aforementioned workshop, the structuring of t
 Step 4: Module 1 rounded itself out with step 4 or workshop 4 briefing us about the use of AI-assisted coding tools like GitHub CoPilot, alongside the use of conditional logic, loops and other customary functions which were applied to the "Palmer Penguins" dataset.
 
 
-	Together, these workshops provided me with a strong baseline foundation in the field of scientific programming, which as I go along the entire length of the subject would be developed one step at a time.
+	
 
